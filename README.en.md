@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/status-early%20development-F59E0B" alt="Status: early development">
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-2563EB" alt="Platform: Windows 10/11">
   <img src="https://img.shields.io/badge/Rust-1.92%2B-111827?logo=rust&logoColor=white" alt="Rust 1.92 or later">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-DC2626" alt="License: GPL-3.0-or-later"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--or--later-DC2626" alt="License: AGPL-3.0-or-later"></a>
 </p>
 
 [中文](./README.md)
@@ -72,4 +72,4 @@ Preferences are stored in `%APPDATA%\Steady-Ink\settings.toml`. Logs and perform
 
 ## License
 
-Steady Ink and its original project icon are licensed under [GPL-3.0](./LICENSE).
+Steady Ink and its original project icon are licensed under [AGPL-3.0-or-later](./LICENSE).

@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/status-early%20development-F59E0B" alt="项目状态：早期开发">
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-2563EB" alt="平台：Windows 10/11">
   <img src="https://img.shields.io/badge/Rust-1.92%2B-111827?logo=rust&logoColor=white" alt="Rust 1.92 或更高版本">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-DC2626" alt="许可证：GPL-3.0-or-later"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--or--later-DC2626" alt="许可证：AGPL-3.0-or-later"></a>
 </p>
 
 [English Document](./README.en.md)
@@ -73,4 +73,4 @@ Steady Ink 当前仅支持 Windows 和单显示器，不包含任何联网功能
 
 ## 许可证
 
-Steady Ink 及项目原创图标使用 [GPL-3.0](./LICENSE) 许可证.
+Steady Ink 及项目原创图标使用 [AGPL-3.0-or-later](./LICENSE) 许可证.
